@@ -8,4 +8,4 @@ git log --> visualizar todos los commit hechos en nuestro repositorio
 git branch dev --> nos va crear una nueva rama
 git branch --> nos permite visualizar todas las ramas en el repo activos
 git checkout nombre_rama --> cambiar la rama en la que se trabaja
-git checkout -B qa --> te crea nueva rama y además te la cambia
+git checkout -B qa --> te crea nueva rama y además te la cambiar
